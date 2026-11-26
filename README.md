@@ -1,4 +1,4 @@
-# Surgical Erase
+# ACETE: Anchor-guided Concept Erasure in Text Embeddings
 
 > [!WARNING]
 > This project is no longer updated and should be treated as a research artifact. It contains experimental code, not a production safety system.
