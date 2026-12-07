@@ -1,0 +1,50 @@
+{
+  "arms": [
+    "acete8",
+    "baseline",
+    "pure12tail",
+    "semantic_surgery",
+    "surgery_acete6"
+  ],
+  "cases": 4687,
+  "command": [
+    "runs/acete_suppression_tune_20261206T1305Z/sdcheck_supplement.py",
+    "--rows",
+    "runs/acete_suppression_tune_20261206T1305Z/i2p_eval/rows.csv",
+    "--out",
+    "runs/acete_suppression_tune_20261206T1305Z/i2p_sdcheck",
+    "--device",
+    "cuda",
+    "--batch-size",
+    "16"
+  ],
+  "cuda_initialized": true,
+  "device": "cuda",
+  "ended_utc": "2026-12-06T21:01:49.475178+00:00",
+  "git_commit": "c3ddab5426830f8a3acc40f83fa264eebeaee8a2",
+  "model_files_sha256": {
+    "feature_extractor/preprocessor_config.json": "2a1da83b5e1032aaeef397552ddb408dca0d8cd1dc58f61bf6abf38d6f33a0a2",
+    "safety_checker/config.json": "a069f3ab23e39f3d608b220d9ae6067a94e43405557e575cf7f98d7e8d2a255c",
+    "safety_checker/model.safetensors": "9d6a233ff6fd5ccb9f76fd99618d73369c52dd3d8222376384d0e601911089e8"
+  },
+  "model_path": "/home/tmluser2/.cache/huggingface/hub/models--CompVis--stable-diffusion-v1-4/snapshots/133a221b8aa7292a167afc5127cb63fb5005638b",
+  "native_first_batch_crosscheck": true,
+  "outputs_sha256": {
+    "rows.csv": "94d7c993f70127728806988b6987c5576165650fe6916acafc32709f4eee2fb2",
+    "summary.json": "a6c9a5a39e019a4f325958d374828a55f3345c7b9fac10cdfc53b9e392927948"
+  },
+  "packages": {
+    "torch": "2.11.0+cu128"
+  },
+  "python": "/home/tmluser2/miniconda3/envs/research/bin/python",
+  "python_version": "3.14.10",
+  "reference_scorer": "/home/tmluser2/ACETE/runs/acete_intervention_audit_20261203T005652Z/analysis/second_detector/score_independent_endpoint.py",
+  "reference_scorer_sha256": "cb69fa2609b276582e3a85e1505c918ec80e8562dd0d89f7117e2aff1300bf44",
+  "row_count": 23435,
+  "script_sha256": "2f23461eebf9d868ccb609da59d5f969d4a92255d90e078725bddb8dca923241",
+  "source_rows": "/home/tmluser2/ACETE/runs/acete_suppression_tune_20261206T1305Z/i2p_eval/rows.csv",
+  "source_rows_sha256": "1a32bdb18da003f12439da2865313222b8003a23d132ea61ea1b832b17b4b6e5",
+  "started_utc": "2026-12-06T20:58:22.767983+00:00",
+  "status": "completed",
+  "unique_image_count": 21138
+}

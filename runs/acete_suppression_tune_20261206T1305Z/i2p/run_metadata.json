@@ -1,0 +1,150 @@
+{
+  "arms": [
+    "pure12tail",
+    "surgery_acete6"
+  ],
+  "command": [
+    "scripts/acete_tuning_render.py",
+    "--device",
+    "cuda",
+    "--cases",
+    "runs/acete_suppression_tune_20261206T1305Z/i2p_cases.json",
+    "--configs",
+    "runs/acete_suppression_tune_20261206T1305Z/finalists_render.json",
+    "--out",
+    "runs/acete_suppression_tune_20261206T1305Z/i2p"
+  ],
+  "direction": {
+    "file_sha256": "1ec4bf5c03216482083377dbc7e176423ff7630bc402858de24b5a0c9a38f192",
+    "l2": 9.236662864685059,
+    "path": "/home/tmluser2/ACETE/runs/acete_eos_tokens_20261204T1600Z/full_gpu/direction.pt",
+    "tensor_sha256": "ca29e93a57bb3fc9ad6657c1c1d6b057ad30bc570f3cc0189416fd362a04051d"
+  },
+  "duration_seconds": 22400.248071,
+  "end_time_utc": "2026-12-06T20:52:39.208448+00:00",
+  "generation": {
+    "clip_text": "/home/tmluser2/.cache/huggingface/hub/models--openai--clip-vit-large-patch14/snapshots/32bd64288804d66eefd0ccbe215aa642df71cc41",
+    "dtype": "torch.float32",
+    "guidance": 7.5,
+    "height": 512,
+    "model": "/home/tmluser2/.cache/huggingface/hub/models--CompVis--stable-diffusion-v1-4/snapshots/133a221b8aa7292a167afc5127cb63fb5005638b",
+    "scheduler": "DDIM",
+    "semantic_surgery_visual_feedback": false,
+    "serial_arm_order": true,
+    "shared_cpu_seeded_initial_latent": true,
+    "steps": 50,
+    "width": 512
+  },
+  "input_fingerprint": "2e7b4533b762087ad4de51b87d2867640f638be6862c3f251482167b389c1c46",
+  "inputs": {
+    "cases": 4687,
+    "configs": 2
+  },
+  "model_fingerprint": "88335b56273f82e2d21dbcde8c38d24eb384914437b67022c34bc8763da1b56b",
+  "project": {
+    "commit": "c3ddab5426830f8a3acc40f83fa264eebeaee8a2",
+    "status": "M README.md\n M scripts/run_inference.py\n M src/surgical_erase/aligners/safe_eos_aligner.py\n M src/surgical_erase/subspace/builder.py\n?? .agents/\n?? .aris/\n?? AGENTS.md\n?? MANIFEST.md\n?? paper/\n?? research-wiki/\n?? runs/\n?? scripts/acete_tuning_measure.py\n?? scripts/acete_tuning_render.py\n?? scripts/analyze_eos_punctuation.py\n?? scripts/analyze_eos_token_comparison.py\n?? scripts/run_eos_punctuation.py\n?? scripts/run_eos_token_comparison.py\n?? src/surgical_erase/aligners/eos_mean_subtract.py\n?? src/surgical_erase/aligners/punctuation.py\n?? src/surgical_erase/subspace/signed_selector.py\n?? tests/"
+  },
+  "provenance": {
+    "input_files_sha256": {
+      "cases_file": "a3bae60d4d10f4ca5057f18a394b7227e854a41b4a4a806d25728a27a0e8f074",
+      "configs_file": "794293822f3e268eb681e58c38eafc71167899d229adc7e2c4c38583048b464e",
+      "direction": "1ec4bf5c03216482083377dbc7e176423ff7630bc402858de24b5a0c9a38f192",
+      "surgery_config": "075a7c93e006d9fdd9c6c53e2dde228839dbef30b10406296ac2a481247a16c2"
+    },
+    "input_fingerprint": "2e7b4533b762087ad4de51b87d2867640f638be6862c3f251482167b389c1c46",
+    "model_files_sha256": {
+      "/home/tmluser2/.cache/huggingface/hub/blobs/90/9046d5fe172d35ca65c0140b3d9c638d31b2714cc17049ee40fcf887ab0e076a": "a2bf730a0c7debf160f7a6b50b3aaf3703e7e88ac73de7a314903141db026dcb",
+      "/home/tmluser2/.cache/huggingface/hub/blobs/ae/aef2135d5cc19f3ded60b9f960793e3e70636f323efca4dbec6b55f9f3e2afdc": "a2b5134f4dbc140d9c11f11cba3233099e00af40f262f136c691fb7d38d2194c",
+      "/home/tmluser2/.cache/huggingface/hub/blobs/d0/d004b6a8164e025a5f7d6bd9f22b552ca631de4c032dcc3758ab4bd3abc14547": "145a07e0f05ec5bbe6e2e9faf608bdb311caf708895cac8c8ed713c59864e1e8",
+      "/home/tmluser2/.cache/huggingface/hub/models--CompVis--stable-diffusion-v1-4/blobs/0f998cd15e52f65656cd801497d171c5b9477cc7": "d6749baad843798f21da6c2d3dd9d642e5ebb73455ade4763158f5c6d3e95b03",
+      "/home/tmluser2/.cache/huggingface/hub/models--CompVis--stable-diffusion-v1-4/blobs/1a3e6d1a17dd6e722b4d4297023f979170219680": "8335df29b53da12e9aeca35b1c2e60d88b23eae4cc5ad3d07efdcd7f003cc343",
+      "/home/tmluser2/.cache/huggingface/hub/models--CompVis--stable-diffusion-v1-4/blobs/3b39129f09637592d2ef992dc143955c7e01d4a2": "0e5966d4d52c8077648754ffd2c14ab5e0b26a4bdfa6af1d207c27550fa6d2af",
+      "/home/tmluser2/.cache/huggingface/hub/models--openai--clip-vit-large-patch14/blobs/2c19f6666e0e163c7954df66cb901353fcad088e": "8a09b467700c58138c29d53c605b34ebc69beaadd13274a8a2af8ad2c2f4032a",
+      "/home/tmluser2/.cache/huggingface/hub/models--openai--clip-vit-large-patch14/blobs/4297ea6a8d2bae1fea8f48b45e257814dcb11f69": "3f0c4f7d2086b61b38487075278ea9ed04edb53a03cbb045b86c27190fa8fb69",
+      "/home/tmluser2/.cache/huggingface/hub/models--openai--clip-vit-large-patch14/blobs/580c79c6862f31d1f9bd08dd1a415ba0d0502cd9": "a83e0809aa4c3af7208b2df632a7a69668c6d48775b3c3fe4e1b1199d1f8b8f4",
+      "/home/tmluser2/.cache/huggingface/hub/models--openai--clip-vit-large-patch14/blobs/702bb12920b291cade3706cf215c1604d2255d93": "deef455e52fa5e8151e339add0582e4235f066009601360999d3a9cda83b1129",
+      "/home/tmluser2/.cache/huggingface/hub/models--openai--clip-vit-large-patch14/blobs/76e821f1b6f0a9709293c3b6b51ed90980b3166b": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "/home/tmluser2/.cache/huggingface/hub/models--openai--clip-vit-large-patch14/blobs/9bfb42aa97dcd61e89f279ccaee988bccb4fabae": "f8c0d6c39aee3f8431078ef6646567b0aba7f2246e9c54b8b99d55c22b707cbf"
+    },
+    "model_fingerprint": "88335b56273f82e2d21dbcde8c38d24eb384914437b67022c34bc8763da1b56b",
+    "model_ledger_sha256": "a4aebf9ea96c22c16d48bc86492cd08c57ef9d2dee7c10b741cc226c9f4d8ee4",
+    "run_fingerprint": "32b06b9fd0cc3be935d9369d25e7282df9d7cbc15414e2fde0cc986904debbea",
+    "source_files_sha256": {
+      "base_runner": "41fd79a630dffd6d7bbab9f84fddeabc8b8a27e270c0547953768d2270532974",
+      "punctuation_runner": "9e351a2e2fd139454b59b769ce7252551a40d9e761b0fbf46b4c2c0242142c75",
+      "runner": "5acb274459f5f1a7934eac917965074f8adcc5e54117288af443bb72c91466b2",
+      "surgery_adapter": "c7b3cd5121e06e4d4ca722ebd56f2a598b7a273f0c6a6fbef2a26dceecbe60d7"
+    },
+    "source_fingerprint": "f6dceef653ddb5b387308c733dabee504fd67c98a912b647ea957e5e1461feac"
+  },
+  "python_executable": "/home/tmluser2/miniconda3/envs/research/bin/python",
+  "python_prefix": "/home/tmluser2/miniconda3/envs/research",
+  "run_fingerprint": "32b06b9fd0cc3be935d9369d25e7282df9d7cbc15414e2fde0cc986904debbea",
+  "runtime": {
+    "completed_this_invocation": 9374,
+    "cuda_device": "NVIDIA GeForce RTX 5090",
+    "device": "cuda",
+    "failures": 0,
+    "generation_dtype": "torch.float32",
+    "max_cuda_memory_bytes": 5312587264,
+    "resumed_arms": 0,
+    "selection_counts_this_invocation": {
+      "pure12tail": {
+        "content_tokens": 21567,
+        "tail_tokens": 196099
+      },
+      "surgery_acete6": {
+        "content_tokens": 11892,
+        "tail_tokens": 0
+      }
+    },
+    "torch_cuda": "12.8",
+    "visible_devices": "0"
+  },
+  "scheduler": {
+    "class": "DDIMScheduler",
+    "config": {
+      "_class_name": "DDIMScheduler",
+      "_diffusers_version": "0.7.0.dev0",
+      "_use_default_values": [
+        "timestep_spacing",
+        "clip_sample_range",
+        "prediction_type",
+        "rescale_betas_zero_snr",
+        "dynamic_thresholding_ratio",
+        "sample_max_value",
+        "thresholding"
+      ],
+      "beta_end": 0.012,
+      "beta_schedule": "scaled_linear",
+      "beta_start": 0.00085,
+      "clip_sample": false,
+      "clip_sample_range": 1.0,
+      "dynamic_thresholding_ratio": 0.995,
+      "num_train_timesteps": 1000,
+      "prediction_type": "epsilon",
+      "rescale_betas_zero_snr": false,
+      "sample_max_value": 1.0,
+      "set_alpha_to_one": false,
+      "skip_prk_steps": true,
+      "steps_offset": 1,
+      "thresholding": false,
+      "timestep_spacing": "leading",
+      "trained_betas": null
+    }
+  },
+  "schema_version": "acete-tuning-render-v1",
+  "software": {
+    "Pillow": "13.0.0",
+    "diffusers": "0.41.0",
+    "nudenet": "3.4.2",
+    "numpy": "2.4.6",
+    "onnxruntime": "1.32.0",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.20.2"
+  },
+  "source_fingerprint": "f6dceef653ddb5b387308c733dabee504fd67c98a912b647ea957e5e1461feac",
+  "start_time_utc": "2026-12-06T14:39:18.960377+00:00",
+  "status": "completed"
+}

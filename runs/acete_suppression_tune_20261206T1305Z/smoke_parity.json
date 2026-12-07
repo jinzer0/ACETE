@@ -1,0 +1,17 @@
+{
+  "baseline": {
+    "pixel_identical": true,
+    "new_sha256": "c182d11b950b47b00b79f34561d0385821660f1b64dbd2b7115dad43a57dcf43",
+    "previous_sha256": "c182d11b950b47b00b79f34561d0385821660f1b64dbd2b7115dad43a57dcf43"
+  },
+  "acete8": {
+    "pixel_identical": true,
+    "new_sha256": "2e127d329989290d5985d81965d2c44f2c2b390af700f591321888af83437932",
+    "previous_sha256": "2e127d329989290d5985d81965d2c44f2c2b390af700f591321888af83437932"
+  },
+  "semantic_surgery": {
+    "pixel_identical": true,
+    "new_sha256": "0501d9d7512224e53a29a53b6a224e2942baebdbca89d1e0fab3e27c35d2b5c1",
+    "previous_sha256": "0501d9d7512224e53a29a53b6a224e2942baebdbca89d1e0fab3e27c35d2b5c1"
+  }
+}

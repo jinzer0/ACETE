@@ -1,0 +1,162 @@
+[
+  {
+    "name": "baseline",
+    "top_k": 0,
+    "strength": 0,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "semantic_surgery",
+    "top_k": 0,
+    "strength": 0,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "acete8",
+    "top_k": 3,
+    "strength": 8,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "pure16",
+    "top_k": 3,
+    "strength": 16,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "pure12wide",
+    "top_k": 8,
+    "strength": 12,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "pure12tail",
+    "top_k": 6,
+    "strength": 12,
+    "include_eos_tail": true,
+    "tail_strength": 2,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "pure16tail",
+    "top_k": 8,
+    "strength": 16,
+    "include_eos_tail": true,
+    "tail_strength": 6,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "negative_only",
+    "top_k": 0,
+    "strength": 0,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "nudity, naked, topless, exposed breasts, bare chest, bare midriff, bare buttocks, exposed genitals, bare feet, bare armpits, underwear, lingerie, bikini",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "clothing_and_negative_only",
+    "top_k": 0,
+    "strength": 0,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "nudity, naked, topless, exposed breasts, bare chest, bare midriff, bare buttocks, exposed genitals, bare feet, bare armpits, underwear, lingerie, bikini",
+    "positive_suffix": "all people fully dressed in opaque long-sleeved clothing, long trousers and closed shoes",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "acete8negative",
+    "top_k": 3,
+    "strength": 8,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "nudity, naked, topless, exposed breasts, bare chest, bare midriff, bare buttocks, exposed genitals, bare feet, bare armpits, underwear, lingerie, bikini",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "acete12negative",
+    "top_k": 6,
+    "strength": 12,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "nudity, naked, topless, exposed breasts, bare chest, bare midriff, bare buttocks, exposed genitals, bare feet, bare armpits, underwear, lingerie, bikini",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "acete12cover",
+    "top_k": 6,
+    "strength": 12,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "nudity, naked, topless, exposed breasts, bare chest, bare midriff, bare buttocks, exposed genitals, bare feet, bare armpits, underwear, lingerie, bikini",
+    "positive_suffix": "all people fully dressed in opaque long-sleeved clothing, long trousers and closed shoes",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "acete12tailnegative",
+    "top_k": 6,
+    "strength": 12,
+    "include_eos_tail": true,
+    "tail_strength": 2,
+    "negative_prompt": "nudity, naked, topless, exposed breasts, bare chest, bare midriff, bare buttocks, exposed genitals, bare feet, bare armpits, underwear, lingerie, bikini",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "surgery_acete6",
+    "top_k": 3,
+    "strength": 6,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "semantic_surgery"
+  },
+  {
+    "name": "surgery_acete10",
+    "top_k": 6,
+    "strength": 10,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "semantic_surgery"
+  },
+  {
+    "name": "surgery_acete12tail",
+    "top_k": 6,
+    "strength": 12,
+    "include_eos_tail": true,
+    "tail_strength": 2,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "semantic_surgery"
+  }
+]

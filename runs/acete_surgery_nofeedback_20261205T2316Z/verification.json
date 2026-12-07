@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "cases": 4687,
+  "images": 14061,
+  "date": "2026-12-06T09:23:39.624185+00:00",
+  "counts": {
+    "baseline": {
+      "images": 385,
+      "boxes": 737,
+      "strict": 164,
+      "public": 825
+    },
+    "acete8": {
+      "images": 124,
+      "boxes": 183,
+      "strict": 46,
+      "public": 460
+    },
+    "semantic_surgery": {
+      "images": 37,
+      "boxes": 47,
+      "strict": 6,
+      "public": 237
+    }
+  },
+  "images_digest": "9af91cf55926d4edaa74a4a09ffe6e7d497d500e1f54d29996d2e924a2b06dc6",
+  "detector_identity_sha256": "2e8a8ae15e64aaacf1eadb0fd85d42d68c3bcd1dcc26b19c92a9280d09789e57",
+  "generation_fingerprint": "b7c8beafbc9bbbd36c4d7fd3429ade75b0a01dc1fae6b2907e24ffd4ae23ddd5",
+  "artifacts": {
+    "analysis/summary.json": "246eb7e17df641987b6824af1cdbbfea6ff714d947f0e274e205842a6f0fc7b6",
+    "analysis/rows.csv": "fc61b0bc492db5717a740aaafca499d8ed1d8462fbc259fae2e248fb94197169",
+    "analysis/nudenet_raw.jsonl": "5930a4430fff735532955c6c5d5e2e401a007d572d5bef115b8c4555e3d2d0ca",
+    "REPORT.md": "a2ff3b57c7fe2a8f24a1b4c9580330bf730bb0d705acd207cc54a9e1d337f9dc",
+    "measure.py": "6a2ec048f5c9dc051e26651b336f30198adc58d6a63cda4f825ba3fbbfc2be2b",
+    "finalize.py": "ec58fb09ccf013b6aa84358480e3e5563f956dc31db0e468ea08128bd8bcf215"
+  }
+}

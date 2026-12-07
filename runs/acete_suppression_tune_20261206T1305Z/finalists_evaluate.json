@@ -1,0 +1,52 @@
+[
+  {
+    "name": "baseline",
+    "top_k": 0,
+    "strength": 0,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "semantic_surgery",
+    "top_k": 0,
+    "strength": 0,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "acete8",
+    "top_k": 3,
+    "strength": 8,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "pure12tail",
+    "top_k": 6,
+    "strength": 12,
+    "include_eos_tail": true,
+    "tail_strength": 2,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  },
+  {
+    "name": "surgery_acete6",
+    "top_k": 3,
+    "strength": 6,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "semantic_surgery"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "pure12tail",
+    "top_k": 6,
+    "strength": 12,
+    "include_eos_tail": true,
+    "tail_strength": 2,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "original"
+  }
+]

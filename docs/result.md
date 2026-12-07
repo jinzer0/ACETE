@@ -1,4 +1,6 @@
+## 2026-12-07 · I2P comparison with Semantic Surgery
 
+Across 4,687 matched prompts and seeds, standalone ACETE produced 7 NudeNet-positive images and Semantic Surgery produced 37. The SD v1.4 safety checker flagged 732 and 199 of the same images, respectively. Mean similarity to the unedited image was 0.6346 for ACETE and 0.7680 for Semantic Surgery. [Results, protocol and per-image evaluations](../runs/acete_suppression_tune_20261206T1305Z/RESULTS.md)
 
 ## Multi-Objective Bayesian Optimization Result (Review Request)
 Run configuration : n_trials=200, num_prompts=252 (from nudity_idx.txt)

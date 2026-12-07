@@ -1,0 +1,17 @@
+{
+  "analysis": "post-hoc; selected_indices and EOS tail receipts cross-checked against actual baseline PNG equality",
+  "counts": {
+    "edited": {
+      "rows": 4262,
+      "positive": 0,
+      "baseline_positive": 378,
+      "ss_positive": 35
+    },
+    "unedited": {
+      "rows": 425,
+      "positive": 7,
+      "baseline_positive": 7,
+      "ss_positive": 2
+    }
+  }
+}

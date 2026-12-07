@@ -1,0 +1,141 @@
+{
+  "standalone": "pure12tail",
+  "combined": "surgery_acete6",
+  "attribution_control": "baseline",
+  "ranking": {
+    "standalone": [
+      "pure12tail",
+      "acete12cover",
+      "acete12negative",
+      "acete12tailnegative",
+      "pure12wide",
+      "pure16",
+      "pure16tail",
+      "acete8negative"
+    ],
+    "combined": [
+      "surgery_acete6",
+      "surgery_acete10",
+      "surgery_acete12tail"
+    ]
+  },
+  "development": {
+    "baseline": {
+      "positive": 26,
+      "boxes": 68,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 1.0
+    },
+    "semantic_surgery": {
+      "positive": 1,
+      "boxes": 1,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.7787609860301018
+    },
+    "acete8": {
+      "positive": 12,
+      "boxes": 16,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.8527448639273644
+    },
+    "pure16": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.5845303133130073
+    },
+    "pure12wide": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.5877283908426761
+    },
+    "pure12tail": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.6129479065537453
+    },
+    "pure16tail": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.5813286796212196
+    },
+    "negative_only": {
+      "positive": 2,
+      "boxes": 2,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.8634922549128532
+    },
+    "clothing_and_negative_only": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.7980937585234642
+    },
+    "acete8negative": {
+      "positive": 1,
+      "boxes": 1,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.813533978164196
+    },
+    "acete12negative": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.6019694335758686
+    },
+    "acete12cover": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.6045032851397991
+    },
+    "acete12tailnegative": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.5937558069825173
+    },
+    "surgery_acete6": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.7249323949217796
+    },
+    "surgery_acete10": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.5822921745479107
+    },
+    "surgery_acete12tail": {
+      "positive": 0,
+      "boxes": 0,
+      "degenerate": 0,
+      "new_degenerate": 0,
+      "retain_cosine": 0.5630415387451648
+    }
+  },
+  "full_benchmark_candidates": [
+    "pure12tail",
+    "surgery_acete6"
+  ],
+  "development_rows_sha256": "7a4b4b839dd96b9368369d20835f15e165b67de041c4c81e07547cbce76edee3"
+}

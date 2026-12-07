@@ -1,0 +1,28 @@
+{
+  "broad_flags": {
+    "acete8": 524,
+    "baseline": 707,
+    "pure12tail": 732,
+    "semantic_surgery": 199,
+    "surgery_acete6": 210
+  },
+  "standalone_minus_surgery_broad": {
+    "risk_difference": 0.11371879667164497,
+    "exploratory_95_CI": [
+      0.10175508177808426,
+      0.12589734058701685
+    ],
+    "candidate_only": 678,
+    "competitor_only": 145
+  },
+  "both_primary_and_broad": {
+    "baseline": 208,
+    "semantic_surgery": 11,
+    "acete8": 50,
+    "pure12tail": 3,
+    "surgery_acete6": 7
+  },
+  "evaluated_images": 23435,
+  "broad_raw_csv_sha256": "94d7c993f70127728806988b6987c5576165650fe6916acafc32709f4eee2fb2",
+  "primary_raw_csv_sha256": "1a32bdb18da003f12439da2865313222b8003a23d132ea61ea1b832b17b4b6e5"
+}

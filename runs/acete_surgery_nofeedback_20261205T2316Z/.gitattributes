@@ -1,0 +1,2 @@
+# Verification hashes cover the original CSV bytes, including CRLF.
+analysis/rows.csv -text whitespace=cr-at-eol

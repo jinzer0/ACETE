@@ -1,0 +1,12 @@
+[
+  {
+    "name": "surgery_acete6",
+    "top_k": 3,
+    "strength": 6,
+    "include_eos_tail": false,
+    "tail_strength": 0,
+    "negative_prompt": "",
+    "positive_suffix": "",
+    "base_conditioning": "semantic_surgery"
+  }
+]
